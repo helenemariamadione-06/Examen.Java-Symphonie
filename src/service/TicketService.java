@@ -1,14 +1,13 @@
 package service;
 
 import entity.Ticket;
-import java.util.ArrayList;
 import java.util.List;
 
 public class TicketService {
-    private List<Ticket> tickets = new ArrayList<>();
+    private List<Ticket> tickets;
 
-    public void ajouterTicket(Ticket ticket) {
-        tickets.add(ticket);
+    public TicketService(List<Ticket> tickets) {
+        this.tickets = tickets;
     }
 
     public Ticket retrouverTicket(int numero) {
